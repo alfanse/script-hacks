@@ -42,11 +42,11 @@ model loaded to: ~/.local/share/strata/
 Step 2: choose the model:
 
 Strata Pack	File Size	How It Runs on Your Rig (12GB VRAM + 32GB RAM)	Recommendation
-Compact (Qwen4-35B-A3B-Compact.strata)	11.49 GB	Fits 100% inside your 12GB VRAM for maximum token speed, though with noticeable quality loss on complex coding/logic prompts.	Pick this if raw speed is your top priority.
-Balanced (Qwen4-35B-A3B-Balanced.strata)	22.64 GB	Keeps active layers in your 12GB VRAM and offloads ~11GB of inactive experts to your 32GB DDR4 RAM. Retains 96.8% of original model accuracy.	Recommended for coding, reasoning, and daily use.
-Ultra (Qwen4-35B-A3B-Ultra.strata)	28.08 GB	Fits across VRAM + RAM, but leaves very little breathing room alongside Windows/Linux and the lookup table.	Skip unless you close all background apps.
+* Compact (Qwen4-35B-A3B-Compact.strata)	11.49 GB	Fits 100% inside your 12GB VRAM for maximum token speed, though with noticeable quality loss on complex coding/logic prompts.	Pick this if raw speed is your top priority.
+8 Balanced (Qwen4-35B-A3B-Balanced.strata)	22.64 GB	Keeps active layers in your 12GB VRAM and offloads ~11GB of inactive experts to your 32GB DDR4 RAM. Retains 96.8% of original model accuracy.	Recommended for coding, reasoning, and daily use.
+* Ultra (Qwen4-35B-A3B-Ultra.strata)	28.08 GB	Fits across VRAM + RAM, but leaves very little breathing room alongside Windows/Linux and the lookup table.	Skip unless you close all background apps.
 
-Strata has model choices built in, I went for: Qwen4-35B-A3B GSQ-RCO-IQ3_XXS 
+Strata has model choices built in, I went for: `Qwen4-35B-A3B GSQ-RCO-IQ3_XXS`
 
 Step 3: Important Settings for Your RX 6700
 
