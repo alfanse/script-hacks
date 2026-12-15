@@ -85,3 +85,11 @@ sudo apt-get install -y xclip
 alias pbcopy='xclip -selection clipboard'
 alias pbpaste='xclip -selection clipboard -o'
 ```
+
+# du skipping googledrive
+
+```bash
+# -x skips other filesystems (gdrive is a FUSE mounted drive)
+# -d max-depth, -h human readable
+du -xh -d 1 |sort -hr
+```
